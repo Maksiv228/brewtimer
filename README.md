@@ -1,6 +1,6 @@
 # Brew Timer
 
-Клиентский мод для Minecraft 26.2 (Fabric): таймеры варки и выдержки для серверов с плагином BreweryX.
+Клиентский мод для Minecraft 26.3 (Fabric): таймеры варки и выдержки для серверов с плагином BreweryX.
 
 ## Котёл
 
@@ -54,4 +54,4 @@
 gradlew.bat build
 ```
 
-Готовый мод появится в `build/libs/brewtimer-1.3.2.jar`. Положите его в папку `mods` вместе с Fabric API для 26.2.
+Готовый мод появится в `build/libs/brewtimer-1.3.3.jar`. Положите его в папку `mods` вместе с Fabric API для 26.3.
