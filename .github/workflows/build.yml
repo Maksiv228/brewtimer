@@ -36,6 +36,6 @@ jobs:
         with:
           tag_name: build-${{ github.run_number }}
           name: Brew Timer (сборка ${{ github.run_number }})
-          body: Готовый мод для Minecraft 26.2 (Fabric). Положите jar в папку mods вместе с Fabric API.
+          body: Готовый мод для Minecraft 26.3 (Fabric). Положите jar в папку mods вместе с Fabric API.
           files: build/libs/*.jar
           make_latest: true
