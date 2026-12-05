@@ -10,7 +10,6 @@ import java.util.Map;
 import java.util.Set;
 
 import com.mojang.blaze3d.platform.InputConstants;
-import org.lwjgl.glfw.GLFW;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -94,9 +93,9 @@ public class BrewTimerClient implements ClientModInitializer {
 
 		KeyMapping.Category category = KeyMapping.Category.register(Identifier.fromNamespaceAndPath("brewtimer", "main"));
 		openKey = KeyMappingHelper.registerKeyMapping(
-				new KeyMapping("key.brewtimer.open", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_B, category));
+				new KeyMapping("key.brewtimer.open", InputConstants.Type.KEYBOARD, InputConstants.KEY_B, category));
 		inspectKey = KeyMappingHelper.registerKeyMapping(
-				new KeyMapping("key.brewtimer.inspect", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_J, category));
+				new KeyMapping("key.brewtimer.inspect", InputConstants.Type.KEYBOARD, InputConstants.KEY_J, category));
 
 		UseBlockCallback.EVENT.register(BrewTimerClient::onUseBlock);
 		ClientTickEvents.END_CLIENT_TICK.register(BrewTimerClient::onTick);
